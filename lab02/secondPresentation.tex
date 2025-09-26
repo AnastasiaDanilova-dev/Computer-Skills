@@ -1,0 +1,97 @@
+\documentclass{beamer}
+\usepackage[T2A]{fontenc}        
+\usepackage[utf8]{inputenc}    
+\usepackage[russian,english]{babel}
+\usepackage{graphicx}
+
+\title{Computer Skills for Scientific Writing}
+
+\author{Данилова Анастасия}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}
+
+  Создаем файл с названием first.tex и помещаем в него приведенный в задании пример.
+
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.6\textwidth]{fig01.jpg}
+    \caption{Редактирование first.tex}
+    \label{fig:fig01}
+  \end{figure}
+\end{frame}
+
+
+\begin{frame}
+  Теперь сохраняем его и запускаем командой: pdflatex first.tex. Смотрим на получившийся файл.
+
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.5\textwidth]{fig03.jpg}
+    \caption{Редактирование first.tex}
+    \label{fig:fig03}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+
+  Рассмотрим, как работают комментарии. Они начинаются с символа \% и не отображаются в Pdf-файле.
+
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig04.jpg}
+    \caption{Комментарии и сноска}
+    \label{fig:fig04}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+    Так выглядит файл после изменений.
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.5\textwidth]{fig05.jpg}
+    \caption{Результат}
+    \label{fig:fig05}
+  \end{figure}
+
+  \begin{figure}
+    \centering
+    \includegraphics[width=0.3\textwidth]{fig06.jpg}
+    \caption{Сноска в конце страницы}
+    \label{fig:fig06}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+    Теперь попробуем поменять файл сами. Например, добавим текста и сделаем отдельный лист - титульный.
+    \begin{figure}[!h]
+        \centering
+        \includegraphics[width=0.7\textwidth]{fig07.jpg}
+        \caption{Редактирование}
+        \label{fig:fig07}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+    Также посмотрим как работает строгий пробел.
+    \begin{figure}[!h]
+        \centering
+        \includegraphics[width=0.5\textwidth]{fig08.jpg}
+        \caption{Титульный лист}
+        \label{fig:fig08}
+  \end{figure}
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{fig09.jpg}
+    \caption{Изменения в тексте}
+    \label{fig:fig09}
+  \end{figure}
+\end{frame}
+
+\end{document}
