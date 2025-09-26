@@ -1,0 +1,94 @@
+\documentclass{article}
+\usepackage[T2A]{fontenc}        
+\usepackage[utf8]{inputenc}    
+\usepackage[russian,english]{babel}
+\usepackage{graphicx}
+
+\title{Computer Skills for Scientific Writing}
+\author{Danilova Anastasia}
+\date{September 2025}
+
+\begin{document}
+  \maketitle
+  \pagebreak
+
+  \textbf{Цель работы:} Создать первый LaTeX документ, изучить структуру, команды, а также сконвертировать в pdf.\smallskip
+  
+  Создаем файл с названием first.tex и помещаем в него приведенный в задании пример.
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig01.jpg}
+    \caption{Редактирование first.tex}
+    \label{fig:fig01}
+  \end{figure}
+
+  Теперь сохраняем его и запускаем командой: pdflatex first.tex
+  
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig02.jpg}
+    \caption{Ввод команды в терминале}
+    \label{fig:fig02}
+  \end{figure}
+
+  Смотрим на получившийся файл.
+  
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig03.jpg}
+    \caption{Результат}
+    \label{fig:fig03}
+  \end{figure}
+
+  Рассмотрим, как работают комментарии. Они начинаются с символа \% и не отображаются в Pdf-файле. Также мы рассмотрели, как работают сноски с помощью команды footnote. 
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig04.jpg}
+    \caption{Комментарии и сноска}
+    \label{fig:fig04}
+  \end{figure}
+
+  Так выглядит файл после изменений.
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig05.jpg}
+    \caption{Результат}
+    \label{fig:fig05}
+  \end{figure}
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig06.jpg}
+    \caption{Сноска в конце страницы}
+    \label{fig:fig06}
+  \end{figure}
+
+  Теперь попробуем поменять файл сами. Например, добавим текста и сделаем отдельный лист - титульный. Также посмотрим как работает строгий пробел.
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig07.jpg}
+    \caption{Редактирование}
+    \label{fig:fig07}
+  \end{figure}
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig08.jpg}
+    \caption{Титульный лист}
+    \label{fig:fig08}
+  \end{figure}
+
+  \begin{figure}[!h]
+    \centering
+    \includegraphics[width=0.8\textwidth]{fig09.jpg}
+    \caption{Изменения в тексте}
+    \label{fig:fig09}
+  \end{figure}
+
+
+  \textbf{Выводы:} В данной работе мы узнали, как работать с LaTeX документом: рассмотрели приведенные примеры и попрактиковались изменять файл самостоятельно.
+\end{document}
